@@ -1,0 +1,91 @@
+{
+    "users": {
+        "npt1162003@gmail.com": {
+            "password": "8e2376fa8285935ac3d15080e307b2b14041fbc82be776004a57e78a439427e1",
+            "role": "Nhà ứng dụng",
+            "profile": {
+                "company_name": "TTTT",
+                "contact_name": "Nguyễn Phước Toàn",
+                "email": "npt1162003@gmail.com",
+                "position": "nhân viên",
+                "phone": "0565621359",
+                "address": "Kiên Giang",
+                "business_fields": [
+                    "Thủy sản"
+                ],
+                "application_type": "Kho vận / Logistics",
+                "main_product": "Tôm càng xanh",
+                "current_operation": "Nuôi theo dạng quảng canh",
+                "current_problems": [
+                    "Không kiểm soát được nguồn gốc"
+                ],
+                "goals": "Kiểm soát được nguồn gốc của tôm",
+                "sales_name": "Nguyễn Văn A",
+                "sales_code": "123434",
+                "sales_phone": "0978878654",
+                "sales_email": "tttt44@gmail.com"
+            }
+        }
+    },
+    "surveys": [
+        {
+            "id": "1780916427",
+            "user_email": "npt1162003@gmail.com",
+            "created_at": "08/06/2026 18:00:27",
+            "updated_at": "08/06/2026 18:00:52",
+            "status": "Bản nháp",
+            "note": "",
+            "items": [
+                {
+                    "code": "UC-A01",
+                    "name": "Đăng ký mã số vùng trồng",
+                    "support": "Tạo hồ sơ vùng trồng hoặc vùng nguyên liệu",
+                    "priority": "M",
+                    "group": "A/B/C - Ghi nhận hoạt động"
+                },
+                {
+                    "code": "UC-A03",
+                    "name": "Định danh vật lý vùng trồng",
+                    "support": "Liên kết vùng trồng thực tế với hệ thống",
+                    "priority": "M",
+                    "group": "A/B/C - Ghi nhận hoạt động"
+                },
+                {
+                    "code": "UC-A04",
+                    "name": "Ghi nhật ký canh tác",
+                    "support": "Ghi nhận các hoạt động sản xuất tại vùng trồng",
+                    "priority": "M",
+                    "group": "A/B/C - Ghi nhận hoạt động"
+                },
+                {
+                    "code": "UC-R01",
+                    "name": "Đăng ký sử dụng RFID",
+                    "support": "Đăng ký nhu cầu sử dụng RFID",
+                    "priority": "M",
+                    "group": "RFID - Định danh đối tượng"
+                },
+                {
+                    "code": "UC-M01",
+                    "name": "Đăng ký User",
+                    "support": "Tạo tài khoản người sử dụng hệ thống",
+                    "priority": "M",
+                    "group": "M - Định danh trách nhiệm"
+                },
+                {
+                    "code": "UC-P01",
+                    "name": "Tạo hồ sơ kiểm chứng dữ liệu",
+                    "support": "Ghi nhận dữ liệu cần kiểm chứng",
+                    "priority": "M",
+                    "group": "CPM - Kiểm chứng dữ liệu"
+                },
+                {
+                    "code": "UC-PoA01",
+                    "name": "Ghi nhận bằng chứng bên ngoài hệ thống",
+                    "support": "Tiếp nhận và quản lý bằng chứng phát sinh ngoài hệ thống Tracking Stamp",
+                    "priority": "M",
+                    "group": "PoA - Bằng chứng bên ngoài hệ thống"
+                }
+            ]
+        }
+    ]
+}
